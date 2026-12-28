@@ -1,0 +1,31 @@
+{
+  "name": "mattermost-claude-connector",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local MCP server that connects Claude to a self-hosted Mattermost",
+  "type": "module",
+  "bin": {
+    "mattermost-claude-connector": "src/index.js"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node scripts/check.js",
+    "local:up": "node scripts/local-up.js",
+    "local:stop": "docker compose --env-file .env.local-server stop",
+    "register": "node scripts/register.js",
+    "unregister": "node scripts/register.js --remove",
+    "test": "node --test test/unit.test.js",
+    "test:live": "node --test test/live.test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eljhkrr/mattermost-claude-connector.git"
+  }
+}
