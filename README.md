@@ -101,3 +101,7 @@ claude mcp add --scope user mattermost -- node "$PWD/src/index.js"
 ## Tests
 
 `npm test` needs nothing running. `npm run test:live` uses the local test server and archives the channels it creates.
+
+## License
+
+[MIT](LICENSE)
